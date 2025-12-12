@@ -1,6 +1,6 @@
 {
   "name": "always-on-top",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
   "main": "main.js",
   "scripts": {
@@ -25,14 +25,14 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "YOUR_GITHUB_USERNAME",
+        "owner": "Williver-collab",
         "repo": "always-on-top"
       }
     ]
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/always-on-top.git"
+    "url": "git+https://github.com/Williver-collab/always-on-top.git"
   },
   "keywords": [],
   "author": "",
